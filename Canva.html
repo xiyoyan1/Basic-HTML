@@ -1,25 +1,24 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Red Rectangle - Canvas</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Canva - Basic HTML</title>
 </head>
 <body>
 
-    <canvas id="myCanvas" width="400" height="250"></canvas>
-
     <script>
-        // Get the canvas element
-        const myCanvas = document.getElementById("myCanvas");
+        const myCanvas = document.createElement("canvas");
 
-        // Get the 2D drawing context
+        myCanvas.width = 400;
+        myCanvas.height = 250;
+
+        document.body.appendChild(myCanvas);
+
         const ctx = myCanvas.getContext("2d");
 
-        // Set the rectangle color
         ctx.fillStyle = "red";
-
-        // Draw the rectangle (x, y, width, height)
         ctx.fillRect(20, 20, 150, 100);
     </script>
 
