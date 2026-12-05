@@ -8,15 +8,19 @@
 </head>
 <body>
 
-<script>
-    const myCanvas = document.createElement("canvas");
-    document.body.appendChild(myCanvas);
+    <script>
+        const myCanvas = document.createElement("canvas");
 
-    const ctx = myCanvas.getContext("2d");
+        myCanvas.width = 400;
+        myCanvas.height = 250;
 
-    ctx.fillStyle = "red";
-    ctx.fillRect(20, 20, 150, 100);
-</script>
+        document.body.appendChild(myCanvas);
+
+        const ctx = myCanvas.getContext("2d");
+
+        ctx.fillStyle = "red";
+        ctx.fillRect(20, 20, 150, 100);
+    </script>
 
 </body>
 </html>
